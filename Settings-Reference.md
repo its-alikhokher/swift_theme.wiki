@@ -100,15 +100,17 @@ exactly as they normally would.
 The sidebar can also be hidden entirely with **Alt+B**, with a small button at
 the screen edge to bring it back.
 
-## Custom Code
+## Custom code
 
-| Setting | What it does |
-|---|---|
-| Custom CSS | Injected into the desk after the theme's own styles. |
-| Custom JS | Injected into the desk. |
+Swift Theme does not inject custom CSS or JavaScript. Earlier versions had two
+fields for it; they were removed, and upgrading clears anything stored in them.
 
-Both are powerful and unguarded — a mistake here can break the desk for
-everyone. Test on a scratch site first.
+A theming app is the wrong place to hold that much power — the fields ran on
+every desk page for every user, with no review and no way to see what had been
+put there. Frappe already covers the need properly:
+
+- **Client Script** for JavaScript, scoped to a DocType and its own permissions.
+- **Website Theme**, or an app of your own, for stylesheet overrides.
 
 ## Per-user preferences
 
